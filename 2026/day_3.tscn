@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://wavd8yb4rww"]
+
+[ext_resource type="Script" uid="uid://dlq5j6ig4dnm1" path="res://day_3.gd" id="1_e5np6"]
+
+[node name="Day3" type="Node2D" unique_id=226820164]
+script = ExtResource("1_e5np6")
+input_file = "res://input_data/3.txt"
+input_type = 2
+
+[node name="Timer" type="Timer" parent="." unique_id=1298722479]
+autostart = true
+
+[connection signal="squares_found" from="." to="." method="_on_squares_found"]

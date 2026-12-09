@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dxvuvranr5bri"]
+
+[ext_resource type="Script" uid="uid://dsa7h5lrnbd3p" path="res://day_4.gd" id="1_ip76e"]
+
+[node name="Day4" type="Node" unique_id=1245337884]
+script = ExtResource("1_ip76e")
+input_file = "res://input_data/4.txt"

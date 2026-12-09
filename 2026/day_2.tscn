@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://sm8022wfyn2m"]
+
+[ext_resource type="Script" uid="uid://c4trupbymqc2e" path="res://day_2.gd" id="1_v36b2"]
+
+[sub_resource type="Gradient" id="Gradient_v36b2"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.125, 0.27884614, 0.47596154, 0.625, 0.77884614, 0.97115386)
+colors = PackedColorArray(1, 0, 0, 1, 1, 0.6, 0, 1, 1, 0.8144046, 0.21687546, 1, 0, 1, 0.13333344, 1, 0, 0.6833334, 1, 1, 0.5500002, 0, 1, 1, 1, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_m1hyp"]
+gradient = SubResource("Gradient_v36b2")
+fill = 3
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0, 0)
+metadata/_snap_enabled = true
+
+[sub_resource type="Gradient" id="Gradient_804wb"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_phl0j"]
+gradient = SubResource("Gradient_804wb")
+width = 16
+height = 16
+
+[node name="Day2" type="Node" unique_id=1572754866]
+script = ExtResource("1_v36b2")
+input_file = "res://input_data/2.txt"
+input_type = 1
+
+[node name="Visualization" type="Node2D" parent="." unique_id=1553202168]
+
+[node name="Field" type="Sprite2D" parent="Visualization" unique_id=480689101]
+texture = SubResource("GradientTexture2D_m1hyp")
+
+[node name="Robot" type="Sprite2D" parent="Visualization" unique_id=1201273810]
+texture = SubResource("GradientTexture2D_phl0j")
+offset = Vector2(45, 0)
+
+[node name="Timer" type="Timer" parent="." unique_id=1440540376]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

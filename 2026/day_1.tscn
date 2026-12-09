@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://ctawiebfi1twg"]
+
+[ext_resource type="Script" uid="uid://cc1vf5tqy65ck" path="res://day_1.gd" id="1_q0lq7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m1hyp"]
+size = Vector2(1598, 20)
+
+[node name="Day1" type="Node2D" unique_id=402864870]
+script = ExtResource("1_q0lq7")
+f = "res://input_data/1.txt"
+part = 1
+
+[node name="Despawner" type="Area2D" parent="." unique_id=1909110637]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Despawner" unique_id=1340287053]
+position = Vector2(519, 672)
+shape = SubResource("RectangleShape2D_m1hyp")
+
+[node name="Timer" type="Timer" parent="." unique_id=1196448657]
+one_shot = true
+
+[connection signal="body_entered" from="Despawner" to="." method="_on_despawner_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
