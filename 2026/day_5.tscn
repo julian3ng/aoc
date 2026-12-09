@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://rpgtg33siqnf"]
+
+[ext_resource type="Script" uid="uid://da8xvqa6gi42w" path="res://day_5.gd" id="1_na08o"]
+
+[node name="Day5" type="Node" unique_id=89390551]
+script = ExtResource("1_na08o")
+input_file = "res://input_data/5.txt"
+override = null
+input_type = 1
